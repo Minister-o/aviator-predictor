@@ -66,7 +66,7 @@ let predictionInterval;
 let socket;
 
 // API Configuration
-const API_BASE_URL = 'http://localhost:3000/api';
+const API_BASE_URL = 'https://aviator-predictor-vb45.onrender.com/api';
 
 // Authentication
 authForm.addEventListener('submit', function(e) {
@@ -166,7 +166,7 @@ function showMessage(text, type) {
 // Start real-time connection with Socket.IO
 function startRealTimeConnection() {
     // Connect to Socket.IO server
-    socket = io('http://localhost:3000');
+    socket = io('https://aviator-predictor-vb45.onrender.com');
     
     // Connection success
     socket.on('connect', function() {
