@@ -1,0 +1,11 @@
+{
+  "name": "aviator-predictor-static",
+  "version": "1.0.0",
+  "description": "Static Aviator Predictor for Surge deployment",
+  "scripts": {
+    "deploy": "surge"
+  },
+  "devDependencies": {
+    "surge": "^0.23.1"
+  }
+}

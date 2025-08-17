@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviator Predictor - Smart Betting Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Aviator Predictor</h1>
+            <p>Smart predictions for your betting success</p>
+        </header>
+
+        <main>
+            <!-- Authentication Section -->
+            <section id="auth-section" class="card">
+                <h2>Connect to Start Predicting</h2>
+                <form id="auth-form">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" required placeholder="Enter your username">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Connect & Predict</button>
+                </form>
+                <div id="auth-message" class="message"></div>
+            </section>
+
+            <!-- Prediction Section (Hidden by default) -->
+            <section id="prediction-section" class="card hidden">
+                <h2>Your Predictions</h2>
+                <div class="prediction-display">
+                    <div class="current-multiplier">
+                        <h3>Current Game</h3>
+                        <div class="multiplier-value" id="current-multiplier">1.00x</div>
+                    </div>
+                    <div class="next-prediction">
+                        <h3>Next Prediction</h3>
+                        <div class="prediction-value" id="next-prediction">2.15x</div>
+                    </div>
+                </div>
+                <div class="prediction-confidence">
+                    <span>Confidence: </span>
+                    <div class="confidence-bar">
+                        <div class="confidence-level" id="confidence-level" style="width: 85%"></div>
+                    </div>
+                    <span id="confidence-percent">85%</span>
+                </div>
+                <div class="betting-apps">
+                    <h3>Connected Betting Apps</h3>
+                    <div class="app-list">
+                        <div class="app-item">
+                            <span class="app-name">1xBet</span>
+                            <span class="app-status connected">Connected</span>
+                        </div>
+                        <div class="app-item">
+                            <span class="app-name">BetWinner</span>
+                            <span class="app-status connected">Connected</span>
+                        </div>
+                        <div class="app-item">
+                            <span class="app-name">Melbet</span>
+                            <span class="app-status disconnected">Disconnected</span>
+                            <button class="btn btn-small reconnect-btn">Reconnect</button>
+                        </div>
+                    </div>
+                </div>
+                <button id="disconnect-btn" class="btn btn-secondary">Disconnect</button>
+            </section>
+
+            <!-- How It Works Section -->
+            <section class="card">
+                <h2>How It Works</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Connect Your Account</h3>
+                            <p>Enter your username and phone number to connect to our prediction system</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Get Real-Time Predictions</h3>
+                            <p>Our algorithm analyzes game patterns and provides accurate predictions</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Place Smart Bets</h3>
+                            <p>Use our predictions to make informed betting decisions</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 Aviator Predictor. For entertainment purposes only.</p>
+        </footer>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
